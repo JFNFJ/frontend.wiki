@@ -1,4 +1,32 @@
-Ejemplo:
+Es una super matriz de `país`, `día`, `genero` y `valoración`:
+```
+"AR": {
+	"11/9": {
+		"male": {
+			"agree": 778,
+			"against": 92,
+			"no": 16
+		},
+		"female": {
+			"agree": 242,
+			"against": 803,
+			"no": 30
+		},
+		"non-binary": {
+			"agree": 19,
+			"against": 40,
+			"no": 4
+		},
+		"brand": {
+			"agree": 6,
+			"against": 3,
+			"no": 0
+		}
+	}
+...
+```
+
+## Ejemplo completo:
 ```
 {
 	"AR": {
